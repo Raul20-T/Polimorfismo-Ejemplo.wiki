@@ -23,17 +23,15 @@ class Cow(Animal):
         return f"{self.name} dice: Moo!"
 
 
-# Función polimórfica
 def animal_sound(animal: Animal):
     print(animal.make_sound())
 
 
-# Crear instancias de diferentes tipos
 dog = Dog("Rex")
 cat = Cat("Whiskers")
 cow = Cow("Bessie")
 
-# Usar polimorfismo
-animal_sound(dog)  # Salida: Rex dice: Woof!
-animal_sound(cat)  # Salida: Whiskers dice: Meow!
-animal_sound(cow)  # Salida: Bessie dice: Moo!
+
+animal_sound(dog)  
+animal_sound(cat)  
+animal_sound(cow) 
